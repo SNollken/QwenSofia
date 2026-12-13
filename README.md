@@ -1,8 +1,8 @@
 # QwenSofia
 
-Gateway com compatibilidade parcial com as APIs OpenAI e Anthropic que conecta clientes ao **Qwen (`chat.qwen.ai`)**. O núcleo oferece Chat Completions, Responses API, múltiplas contas, tool calling reconstruído a partir da saída do modelo, uploads multimodais no fluxo Chat e sessões persistentes. Também inclui Playwright com stealth, rotação com cooldown, sumarização de contexto, cache comprimido e observabilidade.
+Gateway experimental em TypeScript para integrar aplicativos ao Qwen. Oferece compatibilidade parcial com as APIs OpenAI e Anthropic, com respostas em streaming e suporte a sessões persistentes.
 
-O **QwenSofia** é uma distribuição independente baseada no [QwenBridge](https://github.com/johngbl/qwenproxy-old), com funcionalidades incorporadas do fork [QwenProxy-Saints](https://github.com/SaintsDEV/QwenProxy-Saints). Ela adiciona **painel web de contas**, **criação/autenticação automática** e **auto-create no rate limit** — sem versionar banco SQLite, senhas ou perfis de browser.
+Este projeto é mantido por Sofia e não é afiliado à Qwen. Os créditos e a licença ISC dos projetos de origem estão preservados abaixo.
 
 [![CI](https://github.com/SNollken/QwenSofia/actions/workflows/ci.yml/badge.svg)](https://github.com/SNollken/QwenSofia/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue)](https://www.typescriptlang.org/)
